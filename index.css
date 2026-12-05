@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#F4EFE7;color:#171514;font-family:Montserrat,sans-serif;font-weight:300;overflow-x:hidden}
+:focus-visible{outline:2px solid #B69A70;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@keyframes drift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.drift{background:linear-gradient(120deg,#D9C7B5,#F4EFE7,#D9C7B5);background-size:200% 200%;animation:drift 14s ease infinite}
+@keyframes floaty{50%{transform:translateY(-14px)}}
+.float-ring{position:absolute;right:6%;top:10%;width:90px;height:90px;border:1px solid #B69A70;border-radius:50%;animation:floaty 7s ease-in-out infinite;pointer-events:none}
